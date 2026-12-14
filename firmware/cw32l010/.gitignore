@@ -1,0 +1,7 @@
+# build outputs (make clean removes them)
+*.o
+*.map
+*.lst
+*.elf
+*.hex
+*.bin
